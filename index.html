@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - TV Keys</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #24292e;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background-color: #f6f8fa;
+        }
+        .container {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+            border: 1px solid #e1e4e8;
+        }
+        h1 { color: #0E1827; margin-top: 0; }
+        h2 { color: #1f2937; margin-top: 30px; border-bottom: 1px solid #eaecef; padding-bottom: 8px; }
+        p, li { color: #4b5563; }
+        ul { padding-left: 20px; }
+        .footer { margin-top: 40px; font-size: 13px; color: #6b7280; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy for TV Keys</h1>
+        <p><strong>Effective Date:</strong> October 21, 2026</p>
+        <p><strong>Last Updated:</strong> October 22, 2026</p>
+
+        <p>This Privacy Policy explains how <strong>TV Keys</strong> ("we", "our", or "the app") handles information when you use the app. TV Keys sends remote commands only on your local network or over Bluetooth. Purchases and advertising are handled by Google, as described below. We do not sell your personal information.</p>
+
+        <h2>1. Information that stays on your device</h2>
+        <ul>
+            <li>TV names, local IP addresses, Bluetooth pairings, and pairing certificates are stored in app storage on your phone. We do not operate a server that stores TV connection profiles.</li>
+            <li>Recognized words from voice input are kept in memory while the voice sheet is open. The app does not save an audio recording. The Microphone permission below is where that audio goes.</li>
+            <li>A Play purchase token and product id are cached on the device so Pro can be restored without a network round trip. That cache is not sent to a server we operate.</li>
+            <li>A rewarded ad can store an expiry time on the device for a 24-hour Pro pass. That expiry is not a Google Play purchase and is not sent to a server we operate.</li>
+        </ul>
+
+        <h2>2. Google AdMob and consent</h2>
+        <p>The free plan shows ads through the Google Mobile Ads SDK (AdMob), version used in the current app build. Pro, including a 24-hour pass from a rewarded ad, does not request ads. Ads are not placed on the Remote or Touchpad screens. A banner may appear on Devices and on Settings. A rewarded ad is offered from Settings. At most one interstitial is shown per app session, and only when you leave Settings, never during setup or pairing.</p>
+        <p>Before ads are requested, the app uses Google's User Messaging Platform (UMP) to show a consent form where required (for example in the EEA, the UK, and Switzerland). If you do not allow ads, we do not load them. Where the form requires it, Settings includes an Ad privacy control so you can change that choice.</p>
+        <p>When ads are requested, Google may collect and share, for advertising, analytics, and fraud prevention:</p>
+        <ul>
+            <li>IP address, which can be used to estimate approximate location.</li>
+            <li>Advertising ID, app set ID, and, where applicable, other identifiers of accounts signed in on the device.</li>
+            <li>Product interactions such as app launches, taps, and video views, including how you interact with an ad.</li>
+            <li>Diagnostic information about app and SDK performance, such as launch time, hang rate, and energy use.</li>
+        </ul>
+        <p>You can reset or delete the advertising ID in Android settings. You can also limit ad personalization in Google's ads settings. Google's handling of this data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and in Google's <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Mobile Ads SDK data disclosure</a>. Ad data is encrypted in transit.</p>
+
+        <h2>3. Google Play Billing</h2>
+        <p>TV Keys Pro (lifetime and subscription) is sold through Google Play Billing. Google Play processes the payment, stores the purchase on your Google account, and tells the app whether that purchase is active. We do not receive your full payment card number. The app keeps a local cache of the product id and purchase token so it can show Pro while it re-checks Play. Pending purchases do not turn Pro on. Account hold and an expired subscription turn Pro off when Play no longer returns the purchase.</p>
+        <p>Google's handling of purchase data is described in the Google Privacy Policy and the Google Play terms. You can manage or cancel a subscription in Google Play.</p>
+
+        <h2>4. Planned Firebase Crashlytics and Analytics</h2>
+        <p>A later version of TV Keys is planned to add Firebase Crashlytics and Firebase Analytics. <strong>Those SDKs are not in this version of the app, and this version does not send crash or analytics events to Firebase.</strong></p>
+        <p>When they ship, and before they are enabled, this policy and the Play Data safety form will be updated. The intended collection is:</p>
+        <ul>
+            <li><strong>Crashlytics:</strong> crash stack traces, device and OS version, and diagnostic data needed to fix crashes. Crashlytics may also collect an installation identifier.</li>
+            <li><strong>Analytics:</strong> app interactions (screens and feature use) and device identifiers, used to understand which parts of the app people use. Analytics is not used to sell personal information.</li>
+        </ul>
+        <p>Those events would be sent to Google Firebase under the <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>. They are not part of the current build.</p>
+
+        <h2>5. Permissions</h2>
+        <ul>
+            <li><strong>Internet and network state:</strong> local TV discovery and control, Play Billing, the consent form, and ads.</li>
+            <li><strong>Advertising ID:</strong> used by AdMob when you have allowed ads. Pro does not request ads.</li>
+            <li><strong>Wi-Fi multicast:</strong> discovery of TVs on the same local network.</li>
+            <li><strong>Bluetooth connect, scan, and advertise:</strong> pairing the phone as a Bluetooth remote. Scan is not used to derive location.</li>
+            <li><strong>Microphone:</strong> The microphone is used only after you tap the voice button, until recognition ends or you tap again, and the audio is passed to Android's default speech recognizer (SpeechRecognizer.createSpeechRecognizer, not the on-device recognizer, and without an offline preference), which may send it over the network; this app does not record, store, or upload that audio, and sends nothing from voice input anywhere except that recognizer and the paired TV, which receives only the transcript as typed text or a command derived from it.</li>
+            <li><strong>Notifications, vibration, and infrared:</strong> optional controls and haptic feedback. Infrared is used only if the phone has an IR blaster.</li>
+        </ul>
+
+        <h2>6. Children</h2>
+        <p>TV Keys is a household remote. It is not directed at children under 13, and ads are not requested as child-directed. We do not knowingly collect personal information from children. If you believe a child has provided personal information, contact us and we will delete anything we hold.</p>
+
+        <h2>7. Your choices</h2>
+        <ul>
+            <li>Refuse or change ad consent in the UMP form, and use Ad privacy in Settings when that control is available.</li>
+            <li>Reset or delete the advertising ID in Android settings.</li>
+            <li>Buy Pro, or watch a rewarded ad for 24 hours of Pro, to stop ad requests.</li>
+            <li>Uninstall the app to remove the on-device TV list, purchase cache, and rewarded-pass expiry.</li>
+            <li>Manage Play purchases from your Google account.</li>
+        </ul>
+        <p>We do not run a user account. Email us if you want us to confirm what this app itself stores. Ad and purchase records held by Google are deleted through Google's own controls.</p>
+
+        <h2>8. Changes</h2>
+        <p>We will update this policy when our data practices change, including when Firebase Crashlytics or Analytics is added. The effective date at the top will change with that update.</p>
+
+        <h2>9. Contact</h2>
+        <p>Email: <a href="mailto:anantha.techs@gmail.com">anantha.techs@gmail.com</a></p>
+
+        <div class="footer">
+            &copy; 2026 TV Keys. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>
