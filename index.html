@@ -32,9 +32,9 @@
     <div class="container">
         <h1>Privacy Policy for TV Keys</h1>
         <p><strong>Effective Date:</strong> October 21, 2026</p>
-        <p><strong>Last Updated:</strong> November 12, 2026</p>
+        <p><strong>Last Updated:</strong> November 28, 2026</p>
 
-        <p>This Privacy Policy explains how <strong>TV Keys</strong> ("we", "our", or "the app") handles information when you use the app. TV Keys sends remote commands only on your local network or over Bluetooth. Purchases and advertising are handled by Google, as described below. We do not sell your personal information.</p>
+        <p>This Privacy Policy explains how <strong>TV Keys</strong> ("we", "our", or "the app") handles information when you use the app. TV Keys sends remote commands only on your local network or over Bluetooth. Purchases, advertising and optional anonymous diagnostics are handled by Google, as described below. We do not sell your personal information.</p>
 
         <h2>1. Information that stays on your device</h2>
         <ul>
@@ -45,7 +45,7 @@
         </ul>
 
         <h2>2. Google AdMob and consent</h2>
-        <p>The free plan shows ads through the Google Mobile Ads SDK (AdMob), version used in the current app build. Pro, including a 24-hour pass from a rewarded ad, does not request ads. Ads are not placed on the Remote or Touchpad screens. A banner may appear on Devices and on Settings. A rewarded ad is offered from Settings. At most one interstitial is shown per app session, and only when you leave Settings, never during setup or pairing.</p>
+        <p>The free plan shows ads through the Google Mobile Ads SDK (AdMob), version used in the current app build. Pro, including a 24-hour pass from a rewarded ad, does not request ads. A banner may appear on Devices and on Settings and, for some users, below the remote's buttons while a TV is connected; ads never cover a button and never appear on the Touchpad screen. A rewarded ad is offered from Settings and plays only if you choose to watch it. The app does not show full-screen ads you did not ask for.</p>
         <p>Before ads are requested, the app uses Google's User Messaging Platform (UMP) to show a consent form where required (for example in the EEA, the UK, and Switzerland). If you do not allow ads, we do not load them. Where the form requires it, Settings includes an Ad privacy control so you can change that choice.</p>
         <p>When ads are requested, Google may collect and share, for advertising, analytics, and fraud prevention:</p>
         <ul>
@@ -58,20 +58,30 @@
 
         <h2>3. Google Play Billing</h2>
         <p>TV Keys Pro (lifetime and subscription) is sold through Google Play Billing. Google Play processes the payment, stores the purchase on your Google account, and tells the app whether that purchase is active. We do not receive your full payment card number. The app keeps a local cache of the product id and purchase token so it can show Pro while it re-checks Play. Pending purchases do not turn Pro on. Account hold and an expired subscription turn Pro off when Play no longer returns the purchase.</p>
+        <p><strong>Launch offer:</strong> until 4 January 2027 (or a later date we announce in the app), every Pro feature is free and the app offers no purchases. Ads still show during the offer.</p>
         <p>Google's handling of purchase data is described in the Google Privacy Policy and the Google Play terms. You can manage or cancel a subscription in Google Play.</p>
 
-        <h2>4. Planned Firebase Crashlytics and Analytics</h2>
-        <p>A later version of TV Keys is planned to add Firebase Crashlytics and Firebase Analytics. <strong>Those SDKs are not in this version of the app, and this version does not send crash or analytics events to Firebase.</strong></p>
-        <p>When they ship, and before they are enabled, this policy and the Play Data safety form will be updated. The intended collection is:</p>
+        <h2>4. Anonymous diagnostics (Firebase Analytics and Crashlytics)</h2>
+        <p>To learn which TVs people use and fix the ones that fail to connect, TV Keys sends a small set of technical events to Google Firebase Analytics and crash reports to Firebase Crashlytics. You can turn this off at any time in <strong>Settings &rarr; Privacy &rarr; Share anonymous usage and crash data</strong>. In the EEA, the UK and Switzerland it runs only if you allow measurement in the consent form (Privacy choices).</p>
+        <p>What is sent:</p>
         <ul>
-            <li><strong>Crashlytics:</strong> crash stack traces, device and OS version, and diagnostic data needed to fix crashes. Crashlytics may also collect an installation identifier.</li>
-            <li><strong>Analytics:</strong> app interactions (screens and feature use) and device identifiers, used to understand which parts of the app people use. Analytics is not used to sell personal information.</li>
+            <li><strong>Connection results:</strong> the TV brand, the connection method the app used, its support level, the TV model and firmware version when the TV reports them, whether the connection worked or why it failed, how long it took, and which fallback worked.</li>
+            <li><strong>Pairing results:</strong> success, wrong code, declined on the TV, or timed out.</li>
+            <li><strong>Command failures:</strong> the connection method, the kind of command (for example a key or typed text) and the error type. Not which key, and not the text.</li>
+            <li><strong>Discovery results:</strong> how many TVs each search method found.</li>
+            <li><strong>Problem report taps:</strong> that the Report button was tapped, with the TV brand and connection method.</li>
+            <li><strong>First working remote:</strong> the first time a button reaches a TV on your phone, with the TV brand, connection method and how long after installing that happened.</li>
+            <li><strong>Pro screen views:</strong> that the Pro screen opened, what opened it, and which version of the screen was shown.</li>
+            <li><strong>Crash reports:</strong> stack traces, device model, Android version and app state at the time of a crash, with the brand, connection method and support level of the TV in use. For errors that do not crash the app, the error message is removed before sending.</li>
+            <li><strong>Standard Firebase data:</strong> app version, phone model and Android version, an app-instance id and a Crashlytics installation id, and an approximate country that Google derives from the IP address (Google does not store the IP address for Analytics).</li>
         </ul>
-        <p>Those events would be sent to Google Firebase under the <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>. They are not part of the current build.</p>
+        <p>What is <strong>never</strong> sent: TV names, IP addresses or MAC addresses of your TVs, Wi-Fi network names, anything you type or say, or which buttons you press. The advertising ID is not collected by Analytics, and Analytics is never used for advertising.</p>
+        <p><strong>Remote settings:</strong> while the switch is on, the app also fetches a few settings from Firebase Remote Config, for example to turn off a connection method that has stopped working after a TV update. That request carries a Firebase installation id. With the switch off, nothing is fetched and the built-in settings apply.</p>
+        <p>Turning the switch off stops collection immediately, deletes crash reports not yet sent, and resets the analytics id. Firebase processes this data for us under the <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>. Analytics event data is kept for 14 months.</p>
 
         <h2>5. Permissions</h2>
         <ul>
-            <li><strong>Internet and network state:</strong> local TV discovery and control, Play Billing, the consent form, and ads.</li>
+            <li><strong>Internet and network state:</strong> local TV discovery and control, Play Billing, the consent form, ads, and anonymous diagnostics.</li>
             <li><strong>Advertising ID:</strong> used by AdMob when you have allowed ads. Pro does not request ads.</li>
             <li><strong>Wi-Fi multicast:</strong> discovery of TVs on the same local network.</li>
             <li><strong>Bluetooth connect, scan, and advertise:</strong> pairing the phone as a Bluetooth remote. Scan is not used to derive location.</li>
@@ -91,6 +101,7 @@
         <h2>8. Your choices</h2>
         <ul>
             <li>Refuse or change ad consent in the UMP form, and use Ad privacy in Settings when that control is available.</li>
+            <li>Turn off anonymous diagnostics in Settings &rarr; Privacy.</li>
             <li>Reset or delete the advertising ID in Android settings.</li>
             <li>Buy Pro, or watch a rewarded ad for 24 hours of Pro, to stop ad requests.</li>
             <li>Uninstall the app to remove the on-device TV list, purchase cache, and rewarded-pass expiry.</li>
@@ -99,7 +110,7 @@
         <p>We do not run a user account. Email us if you want us to confirm what this app itself stores. Ad and purchase records held by Google are deleted through Google's own controls.</p>
 
         <h2>9. Changes</h2>
-        <p>We will update this policy when our data practices change, including when Firebase Crashlytics or Analytics is added. The effective date at the top will change with that update.</p>
+        <p>We will update this policy when our data practices change. The date at the top changes with each update.</p>
 
         <h2>10. Contact</h2>
         <p>Email: <a href="mailto:anantha.techs@gmail.com">anantha.techs@gmail.com</a></p>
